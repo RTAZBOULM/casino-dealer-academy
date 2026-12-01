@@ -1,0 +1,1 @@
+Dossier volontairement vide : les backgrounds sont dessinés par le code (ui/graphics.py).

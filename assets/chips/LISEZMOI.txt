@@ -1,0 +1,1 @@
+Dossier volontairement vide : les chips sont dessinés par le code (ui/graphics.py).

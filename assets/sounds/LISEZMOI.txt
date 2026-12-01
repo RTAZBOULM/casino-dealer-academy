@@ -1,0 +1,1 @@
+Les sons .wav sont générés ici au premier lancement (ui/sound.py).
