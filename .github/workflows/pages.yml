@@ -27,7 +27,7 @@ jobs:
         with:
           node-version: 22
       - name: Tests de la logique
-        run: node --test web/tests/
+        run: node --test "web/tests/*.test.js"
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

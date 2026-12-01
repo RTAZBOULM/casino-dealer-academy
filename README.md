@@ -26,7 +26,7 @@ pour un ordinateur ; sur téléphone elle s'ouvre mais reste moins confortable.
 - Elle est indépendante de la version Windows : les deux progressions ne se
   mélangent pas.
 - Tester en local : `.venv\Scripts\python -m http.server 8765 -d web`, puis
-  ouvrir http://localhost:8765 ; tests de la logique : `node --test web/tests/`.
+  ouvrir http://localhost:8765 ; tests de la logique : `node --test "web/tests/*.test.js"`.
 - Publication : chaque push sur `main` relance le workflow
   `.github/workflows/pages.yml` (tests puis mise en ligne).
 
